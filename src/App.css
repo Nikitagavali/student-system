@@ -1,0 +1,609 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f7fb;
+  color: #333;
+}
+
+
+
+header {
+  background-color: #173b67;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+header h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+header p {
+  margin-bottom: 20px;
+}
+
+header nav {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+header nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+header nav a:hover {
+  color: #ffd166;
+}
+
+
+
+#students {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+#students h2 {
+  color: #173b67;
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+/* .student-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+} */
+/* .student-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+} */
+
+.student-card {
+  background-color: white;
+  width: 90%;
+  max-width: 370px;
+  margin: 0 auto;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+
+.student-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+}
+
+.student-card h3 {
+  color: #173b67;
+  margin-bottom: 15px;
+}
+
+.student-card p {
+  margin: 12px 0;
+  font-size: 15px;
+}
+
+.student-card button {
+  background-color: #173b67;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  margin-top: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.student-card button:hover {
+  background-color: #2864a5;
+}
+
+
+footer {
+  background-color: #173b67;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+  margin-top: 30px;
+}
+
+footer h2 {
+  margin-bottom: 12px;
+}
+
+footer p {
+  margin: 12px 0;
+}
+
+footer nav {
+  margin: 20px 0;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+footer nav a {
+  color: white;
+  text-decoration: none;
+}
+
+footer nav a:hover {
+  color: #ffd166;
+}
+
+
+
+@media (max-width: 600px) {
+  header nav {
+    gap: 15px;
+  }
+
+  footer nav {
+    gap: 15px;
+  }
+}
+
+/* .student.png {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.student.png {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+}
+
+.student.png h1{
+  font-size: 22px;
+  margin: 0;
+} */
+
+/* .student-card {
+  padding: 15px;
+  max-width: 250px;
+}
+
+.student-card img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 10px auto;
+} */
+/* .student-card {
+  padding: 20px;
+  width: 250px;
+  max-width: 100%;
+}
+
+.student-card img {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: 10px auto;
+} */
+
+.student-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  align-items: start;
+}
+
+.student-card {
+  padding: 12px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.student-card h3 {
+  margin: 5px 0;
+}
+
+.student-card p {
+  margin: 5px 0;
+}
+
+.student-card img {
+  width: 75px;
+  height: 75px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: 8px auto;
+}
+
+.student-card img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6fb;
+}
+
+
+.container {
+  max-width: 1100px;
+  margin: 20px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.container h1 {
+  margin-bottom: 8px;
+  font-size: 28px;
+}
+
+.container > p {
+  margin-bottom: 20px;
+  color: #666;
+}
+
+
+#students h2 {
+  margin-bottom: 18px;
+}
+
+
+.student-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  align-items: start;
+}
+
+
+.student-card {
+  background-color: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+
+.student-card h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+
+.student-card p {
+  font-size: 14px;
+  margin: 5px 0;
+  color: #555;
+}
+
+
+.student-card img {
+  width: 85px;
+  height: 85px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: 10px auto;
+}
+
+
+.student-card button {
+  background-color: #2457a7;
+  color: white;
+  border: none;
+  padding: 9px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+.student-card button:hover {
+  background-color: #173b70;
+}
+
+
+.profile-Details {
+  background: white;
+  max-width: 370px;
+  max-height: 450px;
+  margin: 25px auto;
+  padding: 5px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.profile-Details img {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 15px auto;
+}
+
+.profile-Details h2 {
+  margin-bottom: 12px;
+}
+
+.profile-Details p {
+  margin: 8px 0;
+}
+
+.profile-Details button {
+  padding: 9px 20px;
+  background: #2457a7;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+
+@media (max-width: 600px) {
+  .container {
+    padding: 12px;
+  }
+
+  .container h1 {
+    font-size: 22px;
+  }
+
+  .student-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+.search-btn {
+  background-color: #2563eb;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.search-btn:hover {
+  background-color: #1d4ed8;
+  transform: scale(1.05);
+}
+
+.search-btn:active {
+  transform: scale(0.95);
+}
+/* Search Box */
+.search-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 25px 0;
+}
+
+/* Search Input */
+.search-box input {
+  width: 300px;
+  padding: 12px;
+  border: 2px solid #2563eb;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+}
+
+/* Search Button */
+.search-btn {
+  background-color: #2563eb;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Hover Effect */
+.search-btn:hover {
+  background-color: #1e40af;
+  transform: scale(1.05);
+}
+
+.student-form {
+  background-color: white;
+  color:black;
+   width: 350px;
+  margin: 20px auto;
+  padding: 25px;
+  border: 1px solid black;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+student-form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+.student-form {
+  background-color: white;
+  color: black;
+  width: 350px;
+  margin: 20px auto;
+  padding: 25px;
+  border: 1px solid black;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.student-form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+/* Buttons Setting */
+.form-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.form-buttons button {
+  flex: 1;
+  padding: 11px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+
+
+/* Add Student Button */
+.add-btn {
+  background-color: #2563eb;
+  color: white;
+}
+
+.add-btn:hover {
+  background-color: #1d4ed8;
+}
+
+/* Cancel Button */
+.cancel-btn {
+  background-color: #e5e7eb;
+  color: black;
+}
+
+.cancel-btn:hover {
+  background-color: #d1d5db;
+}
+
+.form-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+/* .add-btn {
+  flex: 1;
+  background-color: #2563eb;
+  color: white;
+}
+
+.cancel-btn {
+  flex: 1;
+  background-color: #e5e7eb;
+  color: black;
+} */
+
+
+/* Add Student Form Buttons */
+
+.add-btn {
+  flex: 1;
+  background-color: #2563eb;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.cancel-btn {
+  flex: 1;
+  background-color: #e5e7eb;
+  color: black;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.add-btn:hover {
+  background-color: #1d4ed8;
+}
+
+.cancel-btn:hover {
+  background-color: #d1d5db;
+}
+
+
+
+/* Add Student and Cancel Buttons */
+
+.student-form button {
+  width: 48%;
+  padding: 11px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* First Button - Add Student */
+.student-form button:first-of-type {
+  background-color: #2563eb;
+  color: white;
+}
+
+/* Second Button - Cancel */
+.student-form button:last-of-type {
+  background-color: #e5e7eb;
+  color: black;
+}
+
+/* Hover Effect */
+.student-form button:first-of-type:hover {
+  background-color: #1d4ed8;
+}
+
+.student-form button:last-of-type:hover {
+  background-color: #d1d5db;
+}
