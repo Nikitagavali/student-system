@@ -1,4 +1,4 @@
-function StudentCard({ student, onView, onEdit }) {
+function StudentCard({ student, onView, onEdit, onDelete }) {
   const image = student.image  || student.img;
 
   return (
@@ -8,8 +8,9 @@ function StudentCard({ student, onView, onEdit }) {
       <p>Course: {student.course}</p>
       <p>City: {student.city}</p>
       <p>Email: {student.email}</p>
-      <button onClick={() => onView(student.id)}>View Details</button>
-      <button onClick={()=> onEdit(student.id)}>Edit</button>
+      <button className="action-btn view-btn" onClick={() => onView(student.id)}>View Details</button>
+      <button className="action-btn edit-btn" onClick={() => onEdit(student.id)}>Edit</button>
+      <button className="action-btn delete-btn" onClick={() => onDelete(student.id)}>Delete</button>
       
     </article>
   );

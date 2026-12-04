@@ -607,3 +607,62 @@ student-form input {
 .student-form button:last-of-type:hover {
   background-color: #d1d5db;
 }
+
+/* .delete-btn {
+  background-color: red;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background-color: darkred;
+} */
+
+
+/* All Action Buttons */
+.view-btn,
+.edit-btn,
+.delete-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin: 5px;
+  transition: 0.3s;
+}
+
+/* View Button */
+.student-card .view-btn {
+  background-color: #2563eb;
+}
+
+.student-card .view-btn:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+/* Edit Button */
+.student-card .edit-btn {
+  background-color: #16a34a;
+}
+
+.student-card .edit-btn:hover {
+  background-color: #15803d;
+  transform: translateY(-2px);
+}
+
+/* Delete Button */
+.student-card .delete-btn {
+  background-color: #dc2626;
+}
+
+.student-card .delete-btn:hover {
+  background-color: #b91c1c;
+  transform: translateY(-2px);
+}

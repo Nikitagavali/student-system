@@ -40,6 +40,19 @@ function App() {
     setSelectedStudent(student ?? null);
   };
 
+  const handleDelete = (id) => {
+  const confirmDelete = window.confirm("Are you sure you want to delete this student?");
+
+  if (confirmDelete) {
+    const updatedStudents = studentlist.filter(
+      (student) => student.id !== id
+    );
+
+    setStudentList(updatedStudents);
+    alert("Student deleted successfully");
+  }
+};
+
   const handleEdit = (id) => {
     const student = studentlist.find((item) => item.id === id);
     setEditStudent(student ?? null);
@@ -230,6 +243,7 @@ function App() {
               student={student}
               onView={handleView}
               onEdit={handleEdit}
+              onDelete={handleDelete}
               />
             ))}
 
